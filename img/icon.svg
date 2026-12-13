@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C7A77"/>
+      <stop offset="1" stop-color="#16413F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0C46A"/>
+      <stop offset="1" stop-color="#C08A2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g stroke="url(#gold)" stroke-width="10" stroke-linecap="round" opacity=".9">
+    <line x1="256" y1="70" x2="256" y2="128"/>
+    <line x1="166" y1="96" x2="190" y2="146"/>
+    <line x1="346" y1="96" x2="322" y2="146"/>
+    <line x1="96" y1="160" x2="140" y2="190"/>
+    <line x1="416" y1="160" x2="372" y2="190"/>
+  </g>
+  <path d="M256 196c-38-26-92-34-150-26v196c58-8 112 0 150 26z" fill="#FFFDF9"/>
+  <path d="M256 196c38-26 92-34 150-26v196c-58-8-112 0-150 26z" fill="#F3EBDD"/>
+  <path d="M256 196v196" stroke="#16413F" stroke-width="6" opacity=".25"/>
+  <g stroke="#C08A2B" stroke-width="7" stroke-linecap="round" opacity=".55">
+    <line x1="140" y1="226" x2="226" y2="232"/>
+    <line x1="140" y1="256" x2="226" y2="262"/>
+    <line x1="140" y1="286" x2="210" y2="291"/>
+    <line x1="286" y1="232" x2="372" y2="226"/>
+    <line x1="286" y1="262" x2="372" y2="256"/>
+    <line x1="302" y1="291" x2="372" y2="286"/>
+  </g>
+</svg>
